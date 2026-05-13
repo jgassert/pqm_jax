@@ -1,0 +1,90 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqm_jax"
+version = "0.1.0"
+description = "JAX reimplementation of the PQM two-sample test (based on the work of Pablo Lemos, Sammy Sharief et. al. 2024)"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Julius Gassert" }
+]
+keywords = ["jax", "two-sample test", "high-dimensional data", "statistical testing", "machine learning"]
+
+[project.urls]
+"Original Project" = "https://github.com/Ciela-Institute/PQM"
+
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "jax",
+  "jaxlib",
+  "numpy",
+  "scipy",
+  "tqdm"
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8",
+  "pytest-cov>=5",
+]
+docs = [
+  "furo>=2024.8.6",
+  "myst-parser>=3",
+  "sphinx>=7",
+  "sphinx-autodoc-typehints>=2",
+]
+dev = [
+  "black>=24",
+  "build>=1.2",
+  "mypy>=1.11",
+  "ruff>=0.6",
+  "twine>=5",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "gpu: tests that require GPU/CUDA availability",
+  "slow: longer-running tests",
+]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+no_implicit_optional = true
+check_untyped_defs = true
