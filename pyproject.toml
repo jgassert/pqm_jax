@@ -13,9 +13,6 @@ authors = [
 ]
 keywords = ["jax", "two-sample test", "high-dimensional data", "statistical testing", "machine learning"]
 
-[project.urls]
-"Original Project" = "https://github.com/Ciela-Institute/PQM"
-
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Science/Research",
@@ -33,6 +30,9 @@ dependencies = [
   "scipy",
   "tqdm"
 ]
+
+[project.urls]
+"Original Project" = "https://github.com/Ciela-Institute/PQM"
 
 [project.optional-dependencies]
 test = [
