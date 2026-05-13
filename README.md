@@ -1,4 +1,4 @@
-# PQM — Posterior Quantile Metric (JAX)
+# PQMass (JAX)
 
 A JAX implementation of the PQM two-sample test. Given samples from two
 distributions, PQM tests the null hypothesis that both are drawn from the
