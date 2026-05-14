@@ -5,7 +5,7 @@ distributions, PQM tests the null hypothesis that both are drawn from the
 same distribution using a Voronoi-tessellated chi-squared statistic.
 
 > [!IMPORTANT]
-> This is a heavily LLM-supported JAX adaptation of the original `pqm` package, which you can find on [github](https://github.com/Ciela-Institute/PQM/tree/main). The paper describing the motivation, maths and results can be found on the [arxiv](https://arxiv.org/abs/2402.04355). The original authors are: Pablo Lemos, Sammy Sharief, Nikolay Malkin, Salma Salhi, Connor Stone, Laurence Perreault-Levasseur, Yashar Hezaveh.
+> This is a LLM-supported JAX adaptation of the original `pqm` package, which you can find on [github](https://github.com/Ciela-Institute/PQM/tree/main). The paper describing the motivation, maths and results can be found on the [arxiv](https://arxiv.org/abs/2402.04355). The original authors are: Pablo Lemos, Sammy Sharief, Nikolay Malkin, Salma Salhi, Connor Stone, Laurence Perreault-Levasseur, Yashar Hezaveh.
 
 Note that the original implementation already uses GPU acceleration via PyTorch. However, installing PyTorch and JAX may be difficult on some machines. Therefore, this may be useful for users that work in a JAX environment and do not want to miss the GPU acceleration.
 
