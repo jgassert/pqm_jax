@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: >
+  If you use this software, please cite it using the metadata below.
+  This package is a JAX reimplementation of the PQMass method; please
+  also cite the original paper by Lemos et al. (2024).
+
+title: "pqm_jax: A JAX Implementation of the PQMass Two-Sample Test"
+version: 0.1.0
+date-released: 2025-05-22
+license: MIT
+
+authors:
+  - family-names: Gassert
+    given-names: Julius
+
+repository-code: https://github.com/jgassert/pqm_jax
+
+abstract: >
+  A JAX reimplementation of the PQMass two-sample test. Given samples from
+  two distributions, pqm_jax tests the null hypothesis that both are drawn
+  from the same distribution using a Voronoi-tessellated chi-squared
+  statistic. Based on the work of Lemos et al. (2024).
+
+references:
+  - type: article
+    title: >
+      PQMass: Probabilistic Assessment of the Quality of Generative Models
+      using Probability Mass Estimation
+    authors:
+      - family-names: Lemos
+        given-names: Pablo
+      - family-names: Sharief
+        given-names: Sammy
+      - family-names: Malkin
+        given-names: Nikolay
+      - family-names: Salhi
+        given-names: Salma
+      - family-names: Stone
+        given-names: Connor
+      - family-names: Perreault-Levasseur
+        given-names: Laurence
+      - family-names: Hezaveh
+        given-names: Yashar
+    year: 2024
+    url: https://arxiv.org/abs/2402.04355
+    identifiers:
+      - type: url
+        value: https://arxiv.org/abs/2402.04355
+        description: arXiv preprint
